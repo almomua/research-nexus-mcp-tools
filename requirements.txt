@@ -1,0 +1,9 @@
+mcp
+fastmcp
+arxiv
+google-genai
+python-dotenv
+google-serper-api
+requests
+httpx
+
